@@ -1,17 +1,15 @@
-import javax.swing.*;
-import java.awt.event.KeyEvent;
-import java.awt.event.KeyListener;
-
 import static java.awt.event.KeyEvent.*;
 
+import javax.swing.*;
+
 public class KeyCounter {
-    JFrame frame;
+  JFrame frame;
 
-    public KeyCounter() {
-        // YOUR CODE HERE
-    }
+  public KeyCounter() {
+    // YOUR CODE HERE
+  }
 
-    public static void main(String[] args) {
-        KeyCounter s = new KeyCounter();
-    }
+  public static void main(String[] args) {
+    KeyCounter s = new KeyCounter();
+  }
 }
